@@ -45,7 +45,7 @@ public class ParkingSystemAppFinal extends JFrame {
         startPanel = new GradientPanel(primaryBlue, lightBlue);
         startPanel.setLayout(new BorderLayout());
 
-        JLabel title = new JLabel("🚗 SMART PARKING SPACE FINDER", JLabel.CENTER);
+        JLabel title = new JLabel("SMART PARKING SPACE FINDER", JLabel.CENTER);
         title.setFont(new Font("Segoe UI Semibold", Font.BOLD, 38));
         title.setForeground(Color.WHITE);
         title.setBorder(new EmptyBorder(150, 10, 30, 10));
@@ -64,7 +64,7 @@ public class ParkingSystemAppFinal extends JFrame {
         mainPanel.add(startPanel, "Start");
 
         // ------------------ SIGNUP PANEL ------------------
-        signupPanel = createFormPanel("📝 Create Your Account");
+        signupPanel = createFormPanel("Create Your Account");
         signupUser = new JTextField();
         signupPass = new JPasswordField();
         signupBtn = createStyledButton("Sign Up");
@@ -75,7 +75,7 @@ public class ParkingSystemAppFinal extends JFrame {
         mainPanel.add(signupPanel, "Signup");
 
         // ------------------ LOGIN PANEL ------------------
-        loginPanel = createFormPanel("🔐 Login to Continue");
+        loginPanel = createFormPanel("Login to Continue");
         loginUser = new JTextField();
         loginPass = new JPasswordField();
         loginBtn = createStyledButton("Login");
